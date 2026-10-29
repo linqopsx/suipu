@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- 谱纸：一张竖版乐谱，上面是几行谱线，下面一个向下的箭头表示缓慢滚动。 -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path
+        android:fillColor="#FFFDF6E8"
+        android:pathData="M32,22 h44 a7,7 0 0 1 7,7 v50 a7,7 0 0 1 -7,7 h-44 a7,7 0 0 1 -7,-7 v-50 a7,7 0 0 1 7,-7 z" />
+    <path
+        android:fillColor="#16463E"
+        android:pathData="M37,34 h34 v2.4 h-34 z M37,42 h34 v2.4 h-34 z M37,50 h34 v2.4 h-34 z M37,58 h34 v2.4 h-34 z" />
+    <path
+        android:fillColor="#2E8B72"
+        android:pathData="M47,66 h14 l-7,11 z" />
+</vector>

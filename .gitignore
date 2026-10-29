@@ -1,0 +1,20 @@
+# Gradle / Android 构建产物
+.gradle/
+.kotlin/
+**/build/
+local.properties
+
+# IDE
+.idea/
+*.iml
+captures/
+
+# 签名材料：仓库里不放任何密钥
+*.jks
+*.keystore
+keystore/
+
+# 杂项
+*.log
+.DS_Store
+dist/
