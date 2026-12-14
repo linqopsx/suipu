@@ -1,9 +1,13 @@
-// 国内镜像放在前面，构建更快；海外网络环境可以删掉带 aliyun 的几行。
+// Use Aliyun mirrors for faster local builds in China; GitHub Actions / CI uses official repositories directly.
+val useChinaMirror = System.getenv("CI") != "true"
+
 pluginManagement {
     repositories {
-        maven("https://maven.aliyun.com/repository/google")
-        maven("https://maven.aliyun.com/repository/public")
-        maven("https://maven.aliyun.com/repository/gradle-plugin")
+        if (useChinaMirror) {
+            maven("https://maven.aliyun.com/repository/google")
+            maven("https://maven.aliyun.com/repository/public")
+            maven("https://maven.aliyun.com/repository/gradle-plugin")
+        }
         google()
         mavenCentral()
         gradlePluginPortal()
@@ -11,8 +15,10 @@ pluginManagement {
 }
 dependencyResolutionManagement {
     repositories {
-        maven("https://maven.aliyun.com/repository/google")
-        maven("https://maven.aliyun.com/repository/public")
+        if (useChinaMirror) {
+            maven("https://maven.aliyun.com/repository/google")
+            maven("https://maven.aliyun.com/repository/public")
+        }
         google()
         mavenCentral()
     }
