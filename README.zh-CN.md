@@ -1,8 +1,8 @@
 # 随谱 SuiPu
 
 <p align="left">
+  <a href="https://github.com/linqopsx/suipu/actions/workflows/android-ci.yml"><img alt="Android CI" src="https://github.com/linqopsx/suipu/actions/workflows/android-ci.yml/badge.svg" /></a>
   <a href="https://github.com/linqopsx/suipu/releases"><img alt="Release" src="https://img.shields.io/github/v/release/linqopsx/suipu?style=flat-square&color=10B981" /></a>
-  <img alt="Android 8.0+" src="https://img.shields.io/badge/Android-8.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
   <img alt="APK ~650 KB" src="https://img.shields.io/badge/APK-~650%20KB-6366F1?style=flat-square" />
   <a href="./LICENSE"><img alt="License MIT" src="https://img.shields.io/badge/License-MIT-blue?style=flat-square" /></a>
 </p>
